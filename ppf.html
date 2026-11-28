@@ -297,6 +297,16 @@ section:not(.hero) :is(h2,.lead,.card,.combo,.grade,.model,.tbl-wrap,.pkg .box,d
 @media(max-width:860px){.mg-in{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.mg *{animation:none!important}}
 </style>
+<style id="mk-css">
+html.gs .w{display:inline-block;white-space:nowrap}
+html.gs .ch{display:inline-block;will-change:transform}
+html.gs h1,html.gs h2{perspective:600px}
+html.gs .hero h1{animation:none!important}
+html.gs section:not(.hero) :is(h2,.lead,.card,.combo,.grade,.model,.tbl-wrap,.pkg .box,details,.way,.stats,.embed),html.gs .mg-in>*{animation:none!important}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="motion.js?v=1" defer></script>
 </head>
 <body>
 <nav>
