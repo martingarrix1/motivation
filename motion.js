@@ -32,6 +32,23 @@
       });
     });
   }
+  /* 띄어쓰기 없이 붙은 덩어리(예: 그라데이션 '수치' + '로')는 줄이 갈라지지 않게 묶음 */
+  function glue(node) {
+    var kids = Array.prototype.slice.call(node.childNodes), i = 0;
+    while (i < kids.length) {
+      var run = [kids[i]];
+      while (i + run.length < kids.length) {
+        var a = run[run.length - 1], b = kids[i + run.length];
+        if (a.nodeType === 1 && b.nodeType === 1 && a.tagName !== 'BR' && b.tagName !== 'BR') run.push(b); else break;
+      }
+      if (run.length > 1) {
+        var g = document.createElement('span'); g.className = 'wg';
+        node.insertBefore(g, run[0]);
+        run.forEach(function (n) { g.appendChild(n); });
+      }
+      i += run.length;
+    }
+  }
   function split(el) {
     var stopsCache = [];
     (function walk(node) {
@@ -50,6 +67,7 @@
       });
     })(el);
     paint(el);
+    glue(el);
     return el.querySelectorAll('.ch');
   }
 
