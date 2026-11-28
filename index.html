@@ -745,6 +745,7 @@ html{overflow-x:clip}
 
   if (hasG && !reduced) {
     gsap.registerPlugin(ScrollTrigger);
+    gsap.ticker.lagSmoothing(0);
     const ease = 'expo.out';
 
     /* 인트로 커튼 → 히어로 */
@@ -760,6 +761,7 @@ html{overflow-x:clip}
       .set(curtain, { display: 'none' })
       .to(heroChars, { yPercent: 0, rotate: 0, filter: 'blur(0px)', duration: 1.2, ease, stagger: .028 }, '-=.45')
       .to('.h-in', { y: 0, autoAlpha: 1, duration: 1, ease, stagger: .1 }, '-=.9');
+    setTimeout(() => { if (tl.progress() < 1) tl.progress(1); }, 4500);
 
     /* 히어로 영상 패럴랙스 */
     gsap.to('#heroVideo', { yPercent: 12, scale: 1.08, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
