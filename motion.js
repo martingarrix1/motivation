@@ -28,7 +28,7 @@
       g.style.webkitTextFillColor = 'currentColor';
       u.forEach(function (x, i) {
         var c = colorAt(stops, u.length === 1 ? 0 : i / (u.length - 1));
-        x.style.color = c; x.style.webkitTextFillColor = c;
+        x.style.setProperty('color', c, 'important'); x.style.setProperty('-webkit-text-fill-color', c, 'important');
       });
     });
   }
