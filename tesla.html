@@ -258,6 +258,35 @@ section:not(.hero) :is(h2,.lead,.card,.combo,.grade,.model,.tbl-wrap,.pkg .box,d
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
+<style id="mg-css">
+.mg{--acc:#8fb0ff;--g1:#4f8bff;--g2:#7c5cff;--g3:#d25cb4;background:#05070c;color:#eef2fa;font-family:'Noto Sans KR',-apple-system,sans-serif;overflow:hidden;width:100%}
+.mg.ppf{--acc:#FDB521;--g1:#FDB521;--g2:#ffcc55;--g3:#ffe7a6}
+.mg *{box-sizing:border-box;min-width:0}
+.mg-mq{border-block:1px solid rgba(255,255,255,.08);padding:18px 0;overflow:hidden}
+.mg-mr{display:flex;width:max-content;animation:mgmq 40s linear infinite}
+.mg-mr span{font-size:clamp(24px,3.6vw,46px);font-weight:900;word-spacing:.12em;white-space:nowrap;padding-right:.9em;display:inline-flex;align-items:center;gap:.9em;color:#eef2fa}
+.mg-mr span:nth-child(even){font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.4)}
+.mg-mr span::after{content:'';width:.28em;height:.28em;border-radius:50%;background:linear-gradient(100deg,var(--g1),var(--g2),var(--g3))}
+@keyframes mgmq{to{transform:translateX(-50%)}}
+.mg-in{max-width:1100px;margin:0 auto;padding:clamp(72px,9vw,120px) max(5vw,20px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.mg-k{font-family:'Instrument Serif',serif;font-style:italic;font-size:20px;color:var(--acc);display:block;margin-bottom:12px}
+.mg h2{word-break:keep-all;text-wrap:balance;font-size:clamp(26px,3.3vw,40px)!important;font-weight:900;line-height:1.25!important;letter-spacing:-.005em;word-spacing:.12em;margin:0;color:#eef2fa}
+.mg h2 em{font-style:normal;background:linear-gradient(100deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.mg p{font-size:clamp(15px,1.5vw,17px);color:rgba(238,242,250,.72);margin:18px 0 0;line-height:1.8;word-break:keep-all}
+.mg small{display:block;margin-top:14px;font-size:12px;color:rgba(238,242,250,.4)}
+.mg-fig{position:relative;aspect-ratio:7/5;border-radius:24px;background:radial-gradient(80% 70% at 20% 0%,color-mix(in srgb,var(--g1) 14%,transparent),transparent 70%),linear-gradient(160deg,#0e1424,#070a12);border:1px solid rgba(255,255,255,.09);overflow:hidden}
+.mg-fig svg{position:absolute;inset:0;width:100%;height:100%}
+.mg-fig text{font-family:'Noto Sans KR',sans-serif}
+.mg .bar{transform-box:fill-box;transform-origin:50% 100%;animation:mgbar 1.6s cubic-bezier(.16,1,.3,1) both}
+@keyframes mgbar{from{transform:scaleY(0)}to{transform:none}}
+@supports (animation-timeline: view()){
+.mg .bar{animation:mgbar linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+.mg-in>*{animation:mgrv linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+@keyframes mgrv{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+}
+@media(max-width:860px){.mg-in{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.mg *{animation:none!important}}
+</style>
 </head>
 <body>
 
@@ -289,6 +318,29 @@ section:not(.hero) :is(h2,.lead,.card,.combo,.grade,.model,.tbl-wrap,.pkg .box,d
     </div>
   </div>
 </section>
+<!--mg-start--><div class="mg tesla"><div class="mg-mq" aria-hidden="true"><div class="mg-mr"><span>MOTIF FOR TESLA</span><span>Glass Roof</span><span>Model 3 · Y · S · X</span><span>Battery-friendly Cooling</span><span>전라지역 신차 패키지</span><span>MOTIF FOR TESLA</span><span>Glass Roof</span><span>Model 3 · Y · S · X</span><span>Battery-friendly Cooling</span><span>전라지역 신차 패키지</span></div></div>
+<div class="mg-in"><div><span class="mg-k">Why the roof matters</span><h2>테슬라의 열은<br><em>머리 위에서 들어옵니다.</em></h2>
+<p>천장 전체가 유리인 차는 햇볕을 그대로 머리 위로 받습니다. 실내가 뜨거워지면 에어컨이 배터리로 더 오래 돌고 그만큼 주행거리가 줄어듭니다. 루프에 열을 반사하는 필름을 시공하면 실내 온도와 냉방 부하가 함께 내려가죠.</p>
+<small>개념도 · 체감 효과는 차종과 주차 환경에 따라 달라집니다</small></div>
+<div class="mg-fig"><svg viewBox="0 0 700 500" role="img" aria-label="테슬라 글래스 루프에 시공한 필름이 적외선을 반사해 실내 열을 줄이는 그림">
+<defs><radialGradient id="ts"><stop offset="0" stop-color="#fff4d6"/><stop offset=".5" stop-color="#ffcf6b" stop-opacity=".8"/><stop offset="1" stop-color="#ff9d3d" stop-opacity="0"/></radialGradient>
+<linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#7fa6ff" stop-opacity=".55"/><stop offset="1" stop-color="#7c5cff" stop-opacity=".35"/></linearGradient>
+<linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a4d" stop-opacity=".35"/><stop offset="1" stop-color="#ff7a4d" stop-opacity="0"/></linearGradient>
+<linearGradient id="cab2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8bff" stop-opacity=".35"/><stop offset="1" stop-color="#4f8bff" stop-opacity="0"/></linearGradient></defs>
+<circle cx="560" cy="70" r="90" fill="url(#ts)"><animate attributeName="r" values="80;98;80" dur="4s" repeatCount="indefinite"/></circle><circle cx="560" cy="70" r="22" fill="#fff8e6"/>
+<path d="M70 360 C 90 320 150 300 200 296 L 260 232 C 300 196 430 194 480 226 L 560 290 C 610 296 640 312 648 352 L 650 384 L 70 384 Z" fill="#10151f" stroke="rgba(238,242,250,.55)" stroke-width="2"/>
+<path d="M262 236 C 300 204 428 202 476 230" fill="none" stroke="url(#tg)" stroke-width="10" stroke-linecap="round"/>
+<path d="M226 296 L 268 246 C 300 222 420 220 462 244 L 520 296 Z" fill="url(#cab)"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.35;.5;.92;1" dur="7s" repeatCount="indefinite"/></path>
+<path d="M226 296 L 268 246 C 300 222 420 220 462 244 L 520 296 Z" fill="url(#cab2)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.35;.5;.92;1" dur="7s" repeatCount="indefinite"/></path>
+<circle cx="170" cy="386" r="34" fill="#05070c" stroke="rgba(238,242,250,.6)" stroke-width="3"/><circle cx="540" cy="386" r="34" fill="#05070c" stroke="rgba(238,242,250,.6)" stroke-width="3"/>
+<g fill="none" stroke-linecap="round" stroke-width="4">
+<path d="M520 110 L 400 210" stroke="#ff6a4d" stroke-dasharray="160" stroke-dashoffset="160"><animate attributeName="stroke-dashoffset" values="160;0;0;160" keyTimes="0;.25;.9;1" dur="7s" repeatCount="indefinite"/></path>
+<path d="M400 210 L 330 110" stroke="#ff6a4d" stroke-dasharray="6 9" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.25;.3;.9;1" dur="7s" repeatCount="indefinite"/><animate attributeName="stroke-dashoffset" values="0;-120" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M500 96 L 340 214 L 300 262" stroke="#f5f1e6" stroke-width="3" stroke-dasharray="260" stroke-dashoffset="260"><animate attributeName="stroke-dashoffset" values="260;260;0;0;260" keyTimes="0;.1;.35;.9;1" dur="7s" repeatCount="indefinite"/></path></g>
+<g font-size="16" font-weight="800"><text x="240" y="100" fill="#ff8a70">적외선 반사</text><text x="252" y="226" fill="#a9c1ff" text-anchor="end" font-size="14">글래스 루프 필름</text>
+<text x="372" y="282" text-anchor="middle" fill="#eef2fa" font-size="15">실내</text></g>
+<text x="372" y="440" text-anchor="middle" font-size="15" font-weight="700" fill="rgba(238,242,250,.75)">냉방이 덜 일하면 배터리도 덜 씁니다</text>
+</svg></div></div></div><!--mg-end-->
 
 <!-- WHY -->
 <section id="why">
