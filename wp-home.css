@@ -196,3 +196,4 @@ font-family:'Noto Sans KR',-apple-system,sans-serif;font-size:16px;line-height:1
 #motifBgm .t{display:none}#motifBgm .eq b{background:#8fb0ff!important}
 #motifBgm.away{opacity:0;transform:translateY(12px);pointer-events:none}
 @media(max-width:600px){.mh .subl{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px;max-width:340px;margin-inline:auto}.mh .subl span{display:none}.mh .subl a{text-align:center;padding:10px 0;border:1px solid rgba(238,242,250,.18);border-radius:99px}}
+@supports (animation-timeline: scroll()){body.home #motifBgm{animation:mbHide linear both;animation-timeline:scroll(root);animation-range:60vh 90vh}@keyframes mbHide{to{opacity:0;transform:translateY(12px);visibility:hidden}}}
